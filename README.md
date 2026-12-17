@@ -11,6 +11,6 @@ OpenScope helps users discover local businesses, explore services, and book appo
 
 ## Try It Live
 Launch the web application directly in your browser:  
-👉 **[Open OpenScope](https://open-scope.ai.studio)
+👉 **[Open Scope](https://open-scope.ai.studio)
 
 
