@@ -1,6 +1,6 @@
 # OpenScope — Local Business Discovery & Booking App
 
-**Live App:** [https://ai.studio](https://ai.studio)
+**Live App:** [https://ai.studio](https://open-scope.ai.studio)
 
 OpenScope helps users discover local businesses, explore services, and book appointments in one place.
 
@@ -11,6 +11,6 @@ OpenScope helps users discover local businesses, explore services, and book appo
 
 ## Try It Live
 Launch the web application directly in your browser:  
-👉 **[Open OpenScope](https://ai.studio)**
+👉 **[Open OpenScope](https://open-scope.ai.studio)
 
 
